@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Lapangan</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ADMIN PANEL</h2>
+
+    <a href="/admin">🏠 Dashboard Admin</a>
+    <a href="/userlist">👥 User List</a>
+    <a href="/kategori">🏐 Data Lapangan</a>
+    <a href="/">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+    <h2>Data Lapangan Volly</h2>
+
+    <p>
+    Daftar lapangan yang tersedia untuk dibooking.
+    </p>
+
+    <table>
+
+        <tr>
+            <th>No</th>
+            <th>Nama Lapangan</th>
+        </tr>
+
+        {% for kategori in kategori_list %}
+
+        <tr>
+
+            <td>{{ loop.index }}</td>
+            <td>{{ kategori }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking Lapangan Volly</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>SMART BOOKING</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+    <a href="/booking">🏐 Booking Lapangan</a>
+    <a href="/riwayat">📖 Riwayat Booking</a>
+    <a href="/">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<h2>Form Booking Lapangan Volly</h2>
+
+<p>
+Silakan isi data booking di bawah ini.
+</p>
+
+<br>
+
+<form method="POST">
+
+    <label>Nama Pemesan</label>
+
+    <input
+    type="text"
+    name="nama"
+    placeholder="Masukkan Nama"
+    required>
+
+    <label>Pilih Lapangan Volly</label>
+
+    <select name="kategori" required>
+
+        {% for kategori in kategori_list %}
+
+        <option value="{{ kategori }}">
+            {{ kategori }}
+        </option>
+
+        {% endfor %}
+
+    </select>
+
+    <br><br>
+
+    <label>Tanggal Booking</label>
+
+    <input
+    type="date"
+    name="tanggal"
+    required>
+
+    <label>Jam Booking</label>
+
+    <input
+    type="time"
+    name="jam"
+    required>
+
+    <br><br>
+
+    <button class="btn" type="submit">
+        Simpan Booking
+    </button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

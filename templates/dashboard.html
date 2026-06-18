@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard User</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>SMART BOOKING</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+    <a href="/booking">🏐 Booking Lapangan</a>
+    <a href="/riwayat">📖 Riwayat Booking</a>
+    <a href="/">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+    <div class="card">
+
+        <h2>Selamat Datang User 👋</h2>
+
+        <p>
+        Selamat datang di Sistem Smart Booking Lapangan Volly.
+        Gunakan menu di samping untuk melakukan pemesanan
+        lapangan volly secara online.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Total Booking</h3>
+
+        <h1>{{ total_booking }}</h1>
+
+        <p>Jumlah booking yang telah dibuat.</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Fitur User</h3>
+
+        <ul style="margin-left:20px; line-height:30px;">
+            <li>Booking Lapangan Volly</li>
+            <li>Melihat Riwayat Booking</li>
+            <li>Memilih Lapangan</li>
+            <li>Logout Sistem</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>

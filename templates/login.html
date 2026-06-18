@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Booking Lapangan Volly</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h1>SMART BOOKING</h1>
+
+    <p>Sistem Booking Lapangan Volly Online</p>
+
+    <br>
+
+    <form action="/proses_login" method="POST">
+
+        <input
+        type="email"
+        name="email"
+        placeholder="Masukkan Email"
+        required>
+
+        <input
+        type="password"
+        name="password"
+        placeholder="Masukkan Password"
+        required>
+
+        <button
+        class="login-btn"
+        type="submit">
+
+        LOGIN
+
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

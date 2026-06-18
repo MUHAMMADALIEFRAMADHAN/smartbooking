@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Riwayat Booking</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>SMART BOOKING</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+    <a href="/booking">🏐 Booking Lapangan</a>
+    <a href="/riwayat">📖 Riwayat Booking</a>
+    <a href="/">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<h2>Riwayat Booking Lapangan</h2>
+
+<p>
+Data booking yang telah tersimpan.
+</p>
+
+<table>
+
+<tr>
+    <th>No</th>
+    <th>Nama</th>
+    <th>Lapangan</th>
+    <th>Tanggal</th>
+    <th>Jam</th>
+</tr>
+
+{% for booking in bookings %}
+
+<tr>
+
+    <td>{{ loop.index }}</td>
+
+    <td>{{ booking.nama }}</td>
+
+    <td>{{ booking.kategori }}</td>
+
+    <td>{{ booking.tanggal }}</td>
+
+    <td>{{ booking.jam }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

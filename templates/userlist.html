@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User List</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ADMIN PANEL</h2>
+
+    <a href="/admin">🏠 Dashboard Admin</a>
+    <a href="/userlist">👥 User List</a>
+    <a href="/kategori">🏐 Data Lapangan</a>
+    <a href="/">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<h2>Data Pengguna</h2>
+
+<p>
+Daftar pengguna yang terdaftar pada sistem.
+</p>
+
+<table>
+
+<tr>
+    <th>No</th>
+    <th>Nama</th>
+    <th>Email</th>
+    <th>Role</th>
+</tr>
+
+{% for user in users %}
+
+<tr>
+
+    <td>{{ loop.index }}</td>
+
+    <td>{{ user.nama }}</td>
+
+    <td>{{ user.email }}</td>
+
+    <td>{{ user.role }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
